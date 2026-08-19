@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Dados reais gerados em cada execução — nunca devem ir pro repositório
+log.csv
+erros_screenshots/
+*.csv
+!exemplo_qrcodes.csv
